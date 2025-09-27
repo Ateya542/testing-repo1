@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year 2 Resources - Kisii University Lab Science</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <div class="header-content">
+            <img src="images/kisii-university-logo.png" alt="Kisii University Logo" class="logo">
+            <h1>Biological Sciences Department</h1>
+            <h2>Bachelor of Science (Laboratory Science and Technology)</h2>
+        </div>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="year1.html">Year 1</a></li>
+            <li><a href="year2.html" class="active">Year 2</a></li>
+            <li><a href="year3.html">Year 3</a></li>
+            <li><a href="year4.html">Year 4</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT AREA for RESOURCES -->
+    <main>
+        <section class="page-header">
+            <h1>Year 2 Resources</h1>
+            <p>Access lecture notes, slides, and other materials for your second-year courses.</p>
+            
+            <!-- SEARCH BAR -->
+            <div class="search-bar">
+                <input type="text" id="resourceSearch" placeholder="Search for a course or topic...">
+                <button onclick="searchResources()">Search</button>
+            </div>
+        </section>
+
+        <section class="resource-container">
+            <div class="resource-filters">
+                <p><strong>Filters:</strong> (To be developed in a future update)</p>
+            </div>
+
+            <div class="course-list">
+
+                <!-- SEMESTER 1 HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px;">Semester I</h3>
+
+                <!-- SEMESTER 1 COURSES -->
+                <div class="course-card" data-course-name="general parasitology">
+                    <h3>ZOOL 240: General Parasitology</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="introductory plant pathology">
+                    <h3>BOTA 251: Introductory Plant Pathology</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="semiconductor physics and devices">
+                    <h3>PHYS 222: Semiconductor Physics and Devices</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="general biological laboratory biotechniques i">
+                    <h3>BIOL 210: General Biological Laboratory Biotechniques I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="cell biology">
+                    <h3>ZOOL 232: Cell Biology</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="calculus i">
+                    <h3>MATH 111: Calculus I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="general genetics">
+                    <h3>BOTA 111: General Genetics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- SEMESTER 2 HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px; margin-top: 40px;">Semester II</h3>
+
+                <!-- SEMESTER 2 COURSES -->
+                <div class="course-card" data-course-name="clinical chemistry i">
+                    <h3>BSLT 212: Clinical Chemistry I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="haematology i">
+                    <h3>BSLT 221: Haematology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="medical microbiology i">
+                    <h3>BSLT 223: Medical Microbiology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="histology & cytology i">
+                    <h3>BSLT 224: Histology & Cytology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="biochemistry ii">
+                    <h3>BIOC 204: Biochemistry II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="biological laboratory biotechniques ii">
+                    <h3>BIOL 220: Biological Laboratory Biotechniques II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="immunology">
+                    <h3>BSLT 222: Immunology</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="organic chemistry ii">
+                    <h3>CHEM 231: Organic Chemistry II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2023 Kisii University - Laboratory Science & Technology. All rights reserved.</p>
+      <p>Website initiated by Ateya Remmingtone,Biology Representative</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory Science & Technology Portal - Kisii University</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Urgent Alert Banner (Hidden by default) -->
+    <div id="urgentAlert" class="urgent-alert" style="display: none;">
+        <div class="alert-content">
+            <span class="alert-icon">⚠️</span>
+            <span class="alert-message" id="alertMessage">Urgent announcement will appear here</span>
+            <button class="alert-close" onclick="closeAlert()">×</button>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <img src="images/kisii-university-logo.png" alt="Kisii University Logo" class="logo">
+            <h1>Biological Sciences Department</h1>
+            <h2>Bachelor of Science (Laboratory Science and Technology)</h2>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="year1.html">Year 1</a></li>
+            <li><a href="year2.html">Year 2</a></li>
+            <li><a href="year3.html">Year 3</a></li>
+            <li><a href="year4.html">Year 4</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Welcome and Stats Grid -->
+        <section class="dashboard-grid">
+            <div class="welcome-card">
+                <h2>Welcome to the Laboratory Science & Technology Portal</h2>
+                <p>Central hub for resources, announcements, and academic information for all Laboratory Science students at Kisii University.</p>
+            </div>
+            
+            <div class="stats-card">
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">Lecture Notes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">180+</span>
+                    <span class="stat-label">Past Papers</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">40+</span>
+                    <span class="stat-label">Laboratory Manuals</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Access and Alerts Grid -->
+        <section class="dashboard-grid">
+            <div class="alerts-card">
+                <h3> Announcements & Updates</h3>
+                <div class="announcement-placeholder">
+                    <p><strong>Announcement feed coming soon in Version 2.0</strong></p>
+                    <p>For now, please check your class WhatsApp groups and university email for latest updates.</p>
+                    <button class="contact-button" onclick="showContactInfo()">Contact Class Representatives</button>
+                </div>
+            </div>
+            
+            <div class="access-card">
+                <h3> Quick Access to Resources</h3>
+                <div class="year-buttons">
+                    <a href="year1.html" class="year-button">Year 1 Resources</a>
+                    <a href="year2.html" class="year-button">Year 2 Resources</a>
+                    <a href="year3.html" class="year-button">Year 3 Resources</a>
+                    <a href="year4.html" class="year-button">Year 4 Resources</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info Modal (Hidden by default) -->
+        <div id="contactModal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close-button" onclick="closeModal()">×</span>
+                <h3>Class Representative Contacts</h3>
+                <div class="contact-list">
+                    <div class="contact-item">
+                        <strong>Overall Departmental Representative</strong>
+                        <span>Ateya Remmingtone</span>
+                        <span>Email: remmingtoneateya@gmail.com</span>
+                        <span>Phone: +254702671139</span>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Year Representatives</strong>
+                        <span>Year 1: Vivian Makori - +254769739852</span>
+                        <span>Year 2: Ateya Remmingtone - +254702671139</span>
+                        <span>Year 3: Brighton Otieno - +254784622740</span>
+                        <span>Year 4: Clair Wanjiku - +254717755226</span>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Important Departmental Contacts</strong>
+                        <span>COD(Dr. Erick Ondari Nyakundi,PhD) - +254710986642</span>
+                        <span>Dean SPAS (Dr. Robert Obogi) - +254723815828</span>
+                    </div>
+                </div>
+                <p><em>The Leaders above are responsible and should be addressed with respect!.</em></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Student Resources</h4>
+                <ul>
+                    <li><a href="https://kisiiuniversity.ac.ke/" target="_blank">Kisii University Main Website</a></li>
+                    <li><a href="#" onclick="showContactInfo()">Class Representatives</a></li>
+                    <li><a href="year1.html">First Year Resources</a></li>
+                    <li><a href="year4.html">Final Year Resources</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Academic Links</h4>
+                <ul>
+                    <li><a href="https://kisiiuniversity.ac.ke/library/library-website">Library Resources</a></li>
+                    <li><a href="https://kisiiuniversity.ac.ke/admin_departments/academic-division">Academic Calendar</a></li>
+                    <li><a href="https://chat.whatsapp.com/JdC0DlQjp3B9SoMwUHlGjg?mode=ems_copy_t">Laboratory Schedules</a></li>
+                    <li><a href="https://kisiiuniversity.ac.ke/researc/2b25301b-de41-435a-a8f1-763f78cd3df2">Research Portal</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="about.html">About This Portal</a></li>
+                    <li><a href="https://web.facebook.com/ateyaremmingtone" onclick="showContactInfo()">Get Help</a></li>
+                    <li><a href="https://wa.me/254702671139">IT Support</a></li>
+                    <li><a href="https://m.me/ateyaremmingtone">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 Kisii University - Department of Biological Sciences. All rights reserved.</p>
+            <p>Laboratory Science & Technology Student Portal | Developed by Biology Representatives</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

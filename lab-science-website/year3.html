@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year 3 Resources - Kisii University Lab Science</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/kisii-university-logo.png" alt="Kisii University Logo" class="logo">
+            <h1>Biological Sciences Department</h1>
+            <h2>Bachelor of Science (Laboratory Science and Technology)</h2>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="year1.html">Year 1</a></li>
+            <li><a href="year2.html">Year 2</a></li>
+            <li><a href="year3.html" class="active">Year 3</a></li>
+            <li><a href="year4.html">Year 4</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <h1>Year 3 Resources</h1>
+            <p>Access lecture notes, slides, and other materials for your third-year courses.</p>
+            
+            <div class="search-bar">
+                <input type="text" id="resourceSearch" placeholder="Search for a course or topic...">
+                <button onclick="searchResources()">Search</button>
+            </div>
+        </section>
+
+        <section class="resource-container">
+            <div class="resource-filters">
+                <p><strong>Note:</strong> Year 3 includes core courses and elective packages. Choose electives according to your specialization.</p>
+            </div>
+
+            <div class="course-list">
+
+                <!-- SEMESTER 1 HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px;">Semester I</h3>
+
+                <!-- CORE COURSES -->
+                <div class="course-card" data-course-name="analytical chemistry">
+                    <h3>CHEM 308: Analytical Chemistry</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="biostatistics">
+                    <h3>BIOL 300: Biostatistics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="instrumentation in physics">
+                    <h3>PHYS 331: Instrumentation in Physics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- ELECTIVES HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px; margin-top: 30px;">Electives (Choose from the following packages)</h3>
+
+                <!-- LAB SCIENCE ELECTIVES -->
+                <div class="course-card" data-course-name="clinical chemistry ii">
+                    <h3>BSLT 312: Clinical Chemistry II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="clinical chemistry iii">
+                    <h3>BSLT 313: Clinical Chemistry III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="medical microbiology ii">
+                    <h3>BSLT 314: Medical Microbiology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="medical microbiology iii">
+                    <h3>BSLT 315: Medical Microbiology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="parasitology & mycology i">
+                    <h3>BSLT 316: Parasitology & Mycology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="parasitology & mycology ii">
+                    <h3>BSLT 317: Parasitology & Mycology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="histology & cytology ii">
+                    <h3>BSLT 318: Histology & Cytology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="histology & cytology iii">
+                    <h3>BSLT 319: Histology & Cytology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="haematology ii">
+                    <h3>BSLT 320: Haematology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="haematology iii">
+                    <h3>BSLT 321: Haematology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="blood transfusion science">
+                    <h3>BSLT 322: Blood Transfusion Science</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="molecular biology i">
+                    <h3>BSLT 323: Molecular Biology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="molecular biology ii">
+                    <h3>BSLT 324: Molecular Biology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="molecular biology iii">
+                    <h3>BSLT 325: Molecular Biology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="laboratory management i">
+                    <h3>BSLT 326: Laboratory Management I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="laboratory management ii">
+                    <h3>BSLT 327: Laboratory Management II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="toxicology i">
+                    <h3>BSLT 328: Toxicology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="toxicology ii">
+                    <h3>BSLT 329: Toxicology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="toxicology iii">
+                    <h3>BSLT 330: Toxicology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="virology i">
+                    <h3>BSLT 331: Virology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="virology ii">
+                    <h3>BSLT 332: Virology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="virology iii">
+                    <h3>BSLT 333: Virology III</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="forensic science">
+                    <h3>BSLT 334: Forensic Science</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- PHYSICS ELECTIVES -->
+                <div class="course-card" data-course-name="nuclear physics">
+                    <h3>PHYS 311: Nuclear Physics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="radiation physics">
+                    <h3>PHYS 312: Radiation Physics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="health physics">
+                    <h3>PHYS 313: Health Physics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="electronics for laboratory">
+                    <h3>PHYS 314: Electronics for Laboratory</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="biophysics">
+                    <h3>PHYS 315: Biophysics</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- BIOTECHNOLOGY ELECTIVE -->
+                <div class="course-card" data-course-name="biotechnology i">
+                    <h3>BIOT 421: Biotechnology I</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- SEMESTER 2 HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px; margin-top: 40px;">Semester II</h3>
+
+                <!-- CORE COURSES SEMESTER 2 -->
+                <div class="course-card" data-course-name="clinical chemistry iv">
+                    <h3>BSLT 325: Clinical Chemistry IV</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="haematology iv">
+                    <h3>BSLT 326: Haematology IV</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="medical microbiology iv">
+                    <h3>BSLT 327: Medical Microbiology IV</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="plant biotechnology">
+                    <h3>BOTA 381: Plant Biotechnology</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- SEMESTER 2 ELECTIVES HEADING -->
+                <h3 style="color: #2c5fa8; border-bottom: 2px solid #add8e6; padding-bottom: 5px; margin-top: 30px;">Semester II Electives</h3>
+
+                <!-- I've included a few Semester 2 electives as examples -->
+                <div class="course-card" data-course-name="immunology ii">
+                    <h3>BSLT 328: Immunology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <div class="course-card" data-course-name="biotechnology ii">
+                    <h3>BSLT 422: Biotechnology II</h3>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Course Outline (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- Note about more electives -->
+                <div class="course-card">
+                    <h3>More Electives Available</h3>
+                    <p>Additional elective courses are available. See the official curriculum for the complete list.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Kisii University - Laboratory Science & Technology. All rights reserved.</p>
+      <p>Website initiated by Ateya Remmingtone,Biology Representative</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

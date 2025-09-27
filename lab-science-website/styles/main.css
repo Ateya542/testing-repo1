@@ -1,0 +1,772 @@
+/* styles/main.css */
+/* This is a CSS comment. It doesn't affect the code, it just helps us understand it. */
+
+/* 1. BASIC PAGE STYLES */
+/* This sets a base font and background for the whole page */
+body {
+    font-family: Arial, sans-serif; /* Uses Arial font or a simple sans-serif if Arial isn't available */
+    margin: 0; /* Removes default margin around the edges of the page */
+    padding: 0; /* Removes default padding */
+    background-color: #f0f8ff; /* This is a very light blue color for the page background */
+    color: #333; /* A dark gray color for the text, which is easier to read than pure black */
+}
+
+/* 2. HEADER STYLES */
+/* Styles the top section with the logo and title */
+header {
+    background-color: #add8e6; /* This is a light blue color for the header background */
+    padding: 20px 0; /* Adds space inside the header (20px top/bottom, 0 left/right) */
+    text-align: center; /* Centers the text and image inside the header */
+    border-bottom: 2px solid #87ceeb; /* Adds a slightly darker blue line at the bottom */
+}
+
+.header-content h1 {
+    margin: 10px 0 5px 0; /* Adds space around the main heading (top, right, bottom, left) */
+    color: #2c5fa8; /* A darker blue for the main title, for better contrast */
+}
+
+.header-content h2 {
+    margin: 0; /* Removes space around the subheading */
+    font-size: 1.1em; /* Makes the subheading slightly smaller than the main heading */
+    color: #4682b4; /* A medium blue for the subheading */
+}
+
+.logo {
+    height: 80px; /* Sets a fixed height for the logo. The width will adjust automatically. */
+}
+
+/* 3. NAVIGATION BAR STYLES */
+/* Styles the menu at the top of the page */
+nav {
+    background-color: #4682b4; /* A medium blue for the navigation bar */
+}
+
+nav ul {
+    list-style-type: none; /* Removes the bullet points from the list */
+    margin: 0;
+    padding: 0;
+    display: flex; /* This is a modern way to make the list items line up horizontally */
+    justify-content: center; /* Centers the menu items */
+}
+
+nav li {
+    margin: 0; /* Removes space between list items */
+}
+
+nav a {
+    display: block; /* Makes the entire area of the link clickable */
+    color: white; /* White text for the links */
+    text-align: center;
+    padding: 14px 20px; /* Adds space inside each link (top/bottom, left/right) */
+    text-decoration: none; /* Removes the underline from the links */
+}
+
+/* Style for when you hover the mouse over a menu link */
+nav a:hover {
+    background-color: #5a9bd4; /* A lighter blue when you hover over a menu item */
+}
+
+/* Style for the active navigation link */
+nav a.active {
+    background-color: #2c5fa8; /* A darker blue */
+    font-weight: bold; /* Makes the text bold */
+}
+
+
+/* 4. MAIN CONTENT STYLES */
+/* Styles the central content area */
+main {
+    padding: 20px; /* Adds space around the content inside the main area */
+    max-width: 1200px; /* Prevents the content from stretching too wide on large screens */
+    margin: 0 auto; /* Centers the main content block on the page */
+}
+
+.welcome, .announcements {
+    background-color: white; /* Puts a white background behind each section */
+    padding: 20px;
+    margin-bottom: 20px; /* Adds space between sections */
+    border-radius: 5px; /* Slightly rounds the corners of the sections */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Adds a subtle shadow for a "lifted" effect */
+}
+
+/* 5. FOOTER STYLES */
+/* Styles the bottom section of the page */
+footer {
+    background-color: #4682b4; /* Same blue as the navigation bar */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px; /* Adds space above the footer */
+}
+
+/* Search Function Styles */
+.course-card {
+    transition: all 0.3s ease; /* Smooth fade effect when hiding/showing */
+}
+
+/* Style for when no results are found */
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+
+/* === STYLES FOR THE ABOUT PAGE === */
+
+.about-header {
+    text-align: center;
+    background: linear-gradient(135deg, #4682b4, #2c5fa8);
+    color: white;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.about-header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.about-header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+    margin: 10px 0 0 0;
+}
+
+/* Profile card styling */
+.profile-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid #4682b4;
+    text-align: center;
+}
+
+.profile-card h2 {
+    color: #2c5fa8;
+    margin-bottom: 5px;
+}
+
+.title {
+    color: #4682b4;
+    font-style: italic;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Bio text styling */
+.bio-text {
+    line-height: 1.8;
+    text-align: left;
+    font-size: 1.05em;
+    color: #444;
+}
+
+.bio-text p {
+    margin-bottom: 20px;
+}
+
+/* Highlight box */
+.highlight-box {
+    background: linear-gradient(135deg, #f0f8ff, #e6f2ff);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px 0;
+    border: 2px solid #add8e6;
+}
+
+.highlight-box h3 {
+    color: #2c5fa8;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.highlight-box h3::before {
+    content: "💼";
+    font-size: 1.2em;
+}
+
+/* Mission card */
+.mission-card {
+    background: linear-gradient(135deg, #fff, #f8fbff);
+    border: 2px dashed #4682b4;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.mission-card h3 {
+    color: #2c5fa8;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Contact info styling */
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.contact-item {
+    background: #f8fbff;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #4682b4;
+}
+
+.contact-item strong {
+    color: #2c5fa8;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Quote styling */
+.inspiration-quote {
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+    background: #f0f8ff;
+    border-radius: 8px;
+    margin: 25px 0;
+    border-left: 4px solid #4682b4;
+    font-size: 1.1em;
+    color: #2c5fa8;
+}
+
+/* Responsive design for about page */
+@media (max-width: 768px) {
+    .about-header h1 {
+        font-size: 2em;
+    }
+    
+    .profile-card {
+        padding: 20px;
+    }
+    
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+}
+ /* === PROFESSIONAL ABOUT PAGE STYLES === */
+
+.story-section {
+    margin: 30px 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffffff, #f8f9fa);
+    border-radius: 10px;
+    border-left: 4px solid var(--steel-blue);
+}
+
+.story-section h3 {
+    color: var(--deep-blue);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.story-section p {
+    line-height: 1.8;
+    color: var(--slate-gray);
+    margin-bottom: 15px;
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.leadership-item {
+    background: var(--light-ice);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid var(--mint-green);
+}
+
+.leadership-item strong {
+    color: var(--deep-blue);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.leadership-item span {
+    color: var(--slate-gray);
+    font-size: 0.9em;
+}
+
+.skills-matrix {
+    margin: 40px 0;
+}
+
+.skills-matrix h3 {
+    text-align: center;
+    color: var(--deep-blue);
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.vision-card {
+    background: linear-gradient(135deg, var(--light-ice), #ffffff);
+    border: 2px solid var(--soft-silver);
+    border-radius: 15px;
+    padding: 30px;
+    margin: 40px 0;
+}
+
+.vision-card h3 {
+    color: var(--deep-blue);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+}
+
+.vision-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.vision-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.vision-item strong {
+    color: var(--steel-blue);
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.vision-item p {
+    color: var(--slate-gray);
+    line-height: 1.6;
+}
+
+/* Professional typography */
+.bio-text {
+    font-size: 1.05em;
+    line-height: 1.7;
+}
+
+.bio-text h3 {
+    color: var(--deep-blue);
+    border-bottom: 2px solid var(--soft-silver);
+    padding-bottom: 10px;
+    margin: 25px 0 15px 0;
+}
+
+/* Enhanced responsive design */
+@media (max-width: 768px) {
+    .story-section {
+        padding: 20px;
+        margin: 20px 0;
+    }
+    
+    .leadership-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .vision-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .skills-categories {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smooth animations */
+.profile-card, .skill-category, .vision-card {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === ENHANCED INTERACTIVE ANIMATIONS === */
+
+/* Pulse animation for skills */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.skill-list li.pulse {
+    animation: pulse 0.5s ease;
+    background: linear-gradient(135deg, #f8f9fa, #e8f4f8);
+    border-left: 3px solid #1abc9c;
+    padding-left: 15px;
+}
+
+/* Bounce animation for links */
+@keyframes bounceIn {
+    0% { transform: scale(0.8); opacity: 0; }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.resource-links a.bounce-in {
+    animation: bounceIn 0.6s ease;
+}
+
+/* Enhanced hover transitions */
+.story-section, .skill-category, .vision-item, .leadership-item {
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Keyboard navigation styles */
+.keyboard-active {
+    box-shadow: 0 0 0 3px #3498db !important;
+    background: linear-gradient(135deg, #ffffff, #e8f4f8) !important;
+    transform: scale(1.02) !important;
+}
+
+/* Vision text expansion */
+.vision-item p {
+    transition: all 0.3s ease;
+    max-height: 60px;
+    overflow: hidden;
+}
+
+.vision-item p.expanded {
+    max-height: 500px;
+}
+
+/* Leadership grid active state */
+.leadership-item.active {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.2);
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-card, .skills-matrix, .vision-card {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Enhanced typewriter cursor */
+.typewriter-quote {
+    border-right: 2px solid #1abc9c;
+    animation: blink 1s infinite;
+    padding-right: 5px;
+}
+
+@keyframes blink {
+    0%, 50% { border-color: #1abc9c; }
+    51%, 100% { border-color: transparent; }
+}
+
+/* Interactive resource links */
+.resource-links a {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.resource-links a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.resource-links a:hover::before {
+    left: 100%;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    .story-section, .skill-category, .vision-item {
+        transform: none !important;
+    }
+    
+    .leadership-item.active {
+        transform: scale(1.02) !important;
+    }
+}
+
+/* === HOMEPAGE SPECIFIC STYLES === */
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* Card Styles */
+.welcome-card, .stats-card, .alerts-card, .access-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.welcome-card h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+.welcome-card p {
+    color: #34495e;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+/* Stats Card */
+.stats-card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.stat-item {
+    padding: 10px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #3498db;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    color: #7f8c8d;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+/* Year Buttons */
+.year-buttons {
+    display: grid;
+    gap: 15px;
+}
+
+.year-button {
+    display: block;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.year-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.3);
+    background: linear-gradient(135deg, #2980b9, #2471a3);
+}
+
+/* Announcements */
+.alerts-card h3, .access-card h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+.announcement-placeholder {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 2px dashed #bdc3c7;
+}
+
+.contact-button {
+    padding: 10px 20px;
+    background: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.contact-button:hover {
+    background: #16a085;
+}
+
+/* Urgent Alert Banner */
+.urgent-alert {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.alert-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.alert-icon {
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+.alert-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #7f8c8d;
+}
+
+.contact-list {
+    margin: 20px 0;
+}
+
+.contact-item {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.contact-item strong {
+    display: block;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.contact-item span {
+    display: block;
+    color: #34495e;
+    margin-bottom: 3px;
+    font-size: 0.9em;
+}
+
+/* Footer Styles */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+    text-align: center;
+    color: #bdc3c7;
+    font-size: 0.9em;
+}
